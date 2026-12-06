@@ -1,6 +1,6 @@
 # A magyar jogrendszer problématérképe
 
-A TK Jogtudományi Intézet (ELTE Centre for Social Sciences, Institute for Legal Studies) 2014 és 2026 között megjelent kutatásaiban – az MTA Law Working Papers sorozat 348 tanulmányában és kilenc tanulmánykötetben – jelzett, a magyar jogrendszert érintő problémák interaktív térképe.
+A TK Jogtudományi Intézet (ELTE Centre for Social Sciences, Institute for Legal Studies) 2014 és 2026 között megjelent kutatásaiban – az MTA Law Working Papers sorozat 348 tanulmányában és tíz tanulmánykötetben – jelzett, a magyar jogrendszert érintő problémák interaktív térképe.
 
 - [Teljes változat](https://rkiss97.github.io/magyar-jogrendszer-problematerkep/) – a forrásjegyzékben a tanulmányok szerzőjével, címével, oldalszámával és az eredeti tanulmányra mutató hivatkozással.
 - [Anonimizált változat](https://rkiss97.github.io/magyar-jogrendszer-problematerkep/problematerkep_anonymized.html) – szerzőnevek, címek és hivatkozások nélkül, a megjelenés évével, az oldalszámmal és a vonatkozó szövegrésszel.
