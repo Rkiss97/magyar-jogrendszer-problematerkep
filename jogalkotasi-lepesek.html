@@ -136,7 +136,7 @@ document.addEventListener('keydown',e=>{if((e.metaKey||e.ctrlKey)&&e.key.toLower
 <button id="jv" type="button">Javaslat</button>
 <div id="jm" role="dialog" aria-modal="true" aria-labelledby="jmt"><div class="box">
 <h3 id="jmt">Javaslat</h3><p class="meta" id="jmm"></p><q id="jmq"></q>
-<label for="jk">Mi a probléma ezzel a résszel? *</label><textarea id="jk"></textarea>
+<label for="jk">Mi a probléma ezzel a résszel? (opcionális magyarázat)</label><textarea id="jk"></textarea>
 <label for="jj">Javasolt módosított szöveg *</label><textarea id="jj"></textarea>
 <label for="jn">Név *</label><input id="jn" autocomplete="off" name="jvname">
 <div class="act"><span id="jst"></span><button class="no" type="button" id="jc">Mégse</button><button class="ok" type="button" id="js">Beküldés</button></div>
@@ -173,7 +173,7 @@ m.addEventListener('click',e=>{if(e.target===m)m.classList.remove('open')});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')m.classList.remove('open')});
 $('js').onclick=async()=>{
  const k=$('jk').value.trim(),j=$('jj').value.trim(),n=$('jn').value.trim();
- if(!k||!j||!n){$('jst').textContent='Minden mező kitöltése kötelező: a probléma leírása, a javasolt módosított szöveg és a név.';return}
+ if(!j||!n){$('jst').textContent='A javasolt módosított szöveg és a név kitöltése kötelező.';return}
  try{localStorage.setItem('jv_n',n)}catch(e){}
  const parts=n.split(/\s+/);const last=parts.shift()||n;const first=parts.join(' ')||'-';
  const fd=new FormData();
