@@ -137,7 +137,7 @@ document.addEventListener('keydown',e=>{if((e.metaKey||e.ctrlKey)&&e.key.toLower
 <div id="jm" role="dialog" aria-modal="true" aria-labelledby="jmt"><div class="box">
 <h3 id="jmt">Javaslat</h3><p class="meta" id="jmm"></p><q id="jmq"></q>
 <label for="jk">Mi a probléma ezzel a résszel? *</label><textarea id="jk"></textarea>
-<label for="jj">Javasolt szöveg (ha van)</label><textarea id="jj"></textarea>
+<label for="jj">Javasolt módosított szöveg *</label><textarea id="jj"></textarea>
 <label for="jn">Név *</label><input id="jn" autocomplete="off" name="jvname">
 <div class="act"><span id="jst"></span><button class="no" type="button" id="jc">Mégse</button><button class="ok" type="button" id="js">Beküldés</button></div>
 </div></div>
@@ -172,14 +172,14 @@ $('jc').onclick=()=>m.classList.remove('open');
 m.addEventListener('click',e=>{if(e.target===m)m.classList.remove('open')});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')m.classList.remove('open')});
 $('js').onclick=async()=>{
- const k=$('jk').value.trim(),n=$('jn').value.trim();
- if(!k||!n){$('jst').textContent='A probléma leírása és a név kötelező.';return}
+ const k=$('jk').value.trim(),j=$('jj').value.trim(),n=$('jn').value.trim();
+ if(!k||!j||!n){$('jst').textContent='Minden mező kitöltése kötelező: a probléma leírása, a javasolt módosított szöveg és a név.';return}
  try{localStorage.setItem('jv_n',n)}catch(e){}
  const parts=n.split(/\s+/);const last=parts.shift()||n;const first=parts.join(' ')||'-';
  const fd=new FormData();
  fd.append('formID',FID);fd.append('simple_spc',FID+'-'+FID);
  fd.append('q2_q2_textbox0',cur.t);fd.append('q3_q3_textbox1',cur.p);fd.append('q4_q4_textarea2',cur.x);
- fd.append('q5_q5_textarea3',k);fd.append('q6_q6_textarea4',$('jj').value.trim());
+ fd.append('q5_q5_textarea3',k);fd.append('q6_q6_textarea4',j);
  fd.append('q7_q7_fullname5[first]',first);fd.append('q7_q7_fullname5[last]',last);
  $('js').disabled=true;$('jst').textContent='Küldés…';
  try{await fetch(URL,{method:'POST',mode:'no-cors',body:fd});$('jst').textContent='Köszönjük, a javaslatot rögzítettük.';setTimeout(()=>m.classList.remove('open'),1400);window.getSelection().removeAllRanges()}
