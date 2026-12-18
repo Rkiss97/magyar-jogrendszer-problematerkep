@@ -50,7 +50,7 @@ dl.rov{display:grid;grid-template-columns:max-content 1fr;gap:4px 16px;margin:0;
 <script>function ao(o){document.querySelectorAll("details.orig").forEach(d=>d.open=!!o)}
 document.addEventListener("click",e=>{const a=e.target.closest("a.ck");if(!a)return;const t=document.querySelector(a.getAttribute("href"));if(!t)return;e.preventDefault();history.pushState(null,"",a.getAttribute("href"));t.scrollIntoView({block:"center",behavior:"smooth"});t.classList.remove("hl");void t.offsetWidth;t.classList.add("hl");let b=t.querySelector(".bb");if(!b){b=document.createElement("a");b.className="bb";b.textContent=" ↩ vissza";t.appendChild(b)}b.href="#";b.onclick=ev=>{ev.preventDefault();history.back();a.scrollIntoView({block:"center"})};});</script><style>
 .rvbar .wrap{display:flex;align-items:center;gap:28px}
-.rvbar .rvtxt{flex:1;min-width:0}
+.rvbar .rvtxt{flex:1;min-width:0;text-align:justify}
 .srchw{position:relative;z-index:25;width:280px;flex:none}
 .srchw.float{position:fixed;top:10px;right:16px}
 .srchw input{width:100%;box-sizing:border-box;font:16px 'EB Garamond',Garamond,Georgia,serif;padding:6px 12px 6px 32px;border:1px solid var(--line);border-radius:999px;color:var(--ink);background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%235d5a66' stroke-width='2'%3E%3Ccircle cx='7' cy='7' r='5'/%3E%3Cpath d='M11 11l4 4'/%3E%3C/svg%3E") no-repeat 11px 50%}
